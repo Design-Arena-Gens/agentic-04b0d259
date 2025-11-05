@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-primary: #5c7cfb;
+  --color-primary-soft: #dbe2ff;
+  --color-secondary: #34c9ad;
+  --color-dark: #0f172a;
+  --color-muted: #6b7280;
+  --color-card: rgba(255, 255, 255, 0.72);
+  --shadow-soft: 0px 30px 60px rgba(93, 116, 250, 0.12);
+  --backdrop: blur(24px);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background-color: transparent;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-primary) 70%, white 30%);
+  color: white;
+}
+
+.glass-panel {
+  background: var(--color-card);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: var(--backdrop);
+}
+
+.container-soft {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
